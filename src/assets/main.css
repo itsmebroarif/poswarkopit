@@ -1,0 +1,59 @@
+:root {
+  --q-primary: #1976D2;
+}
+
+body {
+  background: #f2f2f7;
+  overscroll-behavior-y: none;
+}
+
+/* Dark Mode Styles */
+body.dark,
+body.body--dark {
+  background: #121212;
+  color: #ffffff;
+}
+
+body.dark .q-header,
+body.body--dark .q-header,
+body.dark .q-footer,
+body.body--dark .q-footer {
+  background: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+body.dark .q-card,
+body.body--dark .q-card {
+  background: #1c1c1e;
+  color: #ffffff;
+}
+
+/* Custom list items and cards background override in Dark Mode */
+body.dark .rec-card,
+body.body--dark .rec-card,
+body.dark .menu-list-item,
+body.body--dark .menu-list-item,
+body.dark .cart-item,
+body.body--dark .cart-item {
+  background: #1c1c1e !important;
+  border-color: #2c2c2e !important;
+  color: #ffffff;
+}
+
+/* Expansion header list item background in Dark Mode */
+body.dark .q-expansion-item .q-item,
+body.body--dark .q-expansion-item .q-item {
+  background: #1c1c1e !important;
+  color: #ffffff !important;
+}
+
+/* Fix text and input styles in Dark Mode */
+body.dark .text-dark,
+body.body--dark .text-dark {
+  color: #ffffff !important;
+}
+
+body.dark .bg-white,
+body.body--dark .bg-white {
+  background: #1e1e1e !important;
+}
